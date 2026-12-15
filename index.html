@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Tập Pháp Luật Đại Cương (PLĐC)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <span class="brand-icon">⚖️</span>
+          <div>
+            <div class="brand-title">Ôn Tập PLĐC</div>
+            <div class="brand-sub">Pháp luật đại cương</div>
+          </div>
+        </div>
+        <button class="icon-btn mobile-close" id="closeSidebarBtn" aria-label="Đóng menu">✕</button>
+      </div>
+
+      <nav class="nav-section">
+        <div class="nav-label">Chế độ học</div>
+        <button class="nav-item active" data-view="dashboard">
+          <span>🏠</span> Tổng quan & Tiến độ
+        </button>
+        <button class="nav-item" data-view="flashcards">
+          <span>🗂️</span> Flashcards ghi nhớ
+        </button>
+        <button class="nav-item" data-view="quiz">
+          <span>📝</span> Trắc nghiệm ôn thi
+        </button>
+        <button class="nav-item" data-view="cases">
+          <span>🔍</span> Giải bài tập tình huống
+        </button>
+      </nav>
+
+      <nav class="nav-section">
+        <div class="nav-label">Lý thuyết 7 Chương</div>
+        <div id="chapterNavList"></div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="btn-secondary full-width" id="resetProgressBtn">↺ Đặt lại tiến độ</button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-menu-btn" id="openSidebarBtn" aria-label="Mở menu">☰</button>
+          <div class="search-box">
+            <span class="search-icon">🔎</span>
+            <input type="text" id="searchInput" placeholder="Tìm khái niệm (vd: lỗi cố ý, Quốc hội, thừa kế, SHTT...)" />
+            <button class="clear-search" id="clearSearchBtn" hidden>✕</button>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="progress-pill" id="topProgressPill">0/7 chương</div>
+          <button class="icon-btn" id="themeToggleBtn" title="Đổi giao diện Sáng/Tối">🌙</button>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+        <!-- Dynamic content rendered here -->
+      </main>
+    </div>
+  </div>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
